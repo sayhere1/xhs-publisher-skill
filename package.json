@@ -1,0 +1,12 @@
+{
+  "name": "xiaohongshu-publisher-skill",
+  "version": "1.0.0",
+  "description": "小红书全自动内容生成与发布工具，支持 OpenClaw Agent",
+  "main": "generate.js",
+  "scripts": {
+    "generate": "node generate.js"
+  },
+  "keywords": ["xiaohongshu", "openclaw", "skill", "内容生成", "小红书"],
+  "author": "OpenClaw Agent",
+  "license": "MIT"
+}
